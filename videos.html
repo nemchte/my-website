@@ -257,7 +257,7 @@
 
       videos.forEach(video => {
         const tags = video.dataset.tags.split(' ');
-        const show = selected.some(tag => tags.includes(tag));
+        const show = tags.every(tag => selected.includes(tag));
 
         video.hidden = !show;
 
